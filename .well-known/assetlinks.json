@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.fipecz.recepty",
+    "sha256_cert_fingerprints": ["A4:FB:39:EA:E0:C6:C2:FA:0F:C1:19:B5:F6:4C:66:44:18:E3:F1:86:23:92:66:ED:15:17:0A:94:20:AE:9C:44"]
+  }
+}]
